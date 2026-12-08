@@ -1,0 +1,23 @@
+MESSAGE 1
+Tool used: [AI Gemini]
+Original prompt: write me an email for my boss
+Result: The AI returned a generic fill-in-the-blank email template with placeholders like [Boss's Name] and [Project X] and no real context.
+Improved prompt: I am a Project Manager at Lumio (a 40-person company making lamps and light fittings). Our headquarters is moving from Light City (Ursa Minor Beta) to Magrathea in 5 weeks, and I am relocating with the company while also managing the AUBE lamp range launch for Bazar Betelgeuse in 6 weeks. Write a concise, professional email to my manager, Marek, asking for the exact date and time of the move, what each team member needs to prepare, and which relocation expenses or logistics are covered by Lumio.
+Result: The AI generated a clear, structured email to Marek asking about the exact Magrathea relocation date and time, team preparation tasks, and covered moving expenses while accounting for the AUBE launch timeline.
+What made the difference: Providing the character's role, company context, upcoming relocation and launch deadlines, and specific questions turned a generic template into an actionable email.
+
+MESSAGE 2
+Tool used: [AI Gemini]
+Original prompt: dinner idea
+Result: The AI suggested a single generic oven-baked chicken and roasted vegetable recipe taking about 35 minutes, ignoring the moving context and family needs.
+Improved prompt: Suggest one quick dinner idea for my household of 4 (my partner, myself, and our two kids aged 9 and 6). We are currently packing moving boxes, so it must take 20 minutes or less to prepare and cook, use minimal kitchenware, and be kid-friendly. Give me the dish name, prep time, ingredients, and short steps.
+Result: The AI suggested a 15-minute sheet-pan tortilla pizza recipe for 4 using parchment paper for minimal cleanup and customizable toppings for the kids.
+What made the difference: Specifying household size, kids' ages, moving-day time and cleanup constraints, and output format yielded a practical meal tailored to the situation.
+
+MESSAGE 3
+Tool used: [AI Gemini]
+Original prompt: explain pensions
+Result: The AI gave a technical financial explanation covering defined benefit, defined contribution, and state pensions with jargon unsuitable for a child.
+Improved prompt: Explain what a pension is to my 9-year-old child, who just asked why their grandmother doesn't go to work anymore. Keep it warm, simple, and engaging (around 4-5 sentences), using an everyday analogy a 9-year-old can easily understand, with no financial jargon.
+Result: The AI explained pensions using a piggy-bank analogy filled over years of work that provides a monthly allowance after retirement in a warm, child-friendly tone.
+What made the difference: Defining the target audience (a 9-year-old), tone, length, and ban on financial jargon replaced dry definitions with a clear, relatable story.
